@@ -3,7 +3,7 @@ name: Daily GitHub Action
 
 on:
   schedule:
-    - cron: '15 4 * * *'
+    - cron: '47 10 * * *'
 
 jobs:
   daily-job:
