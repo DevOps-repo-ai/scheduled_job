@@ -3,7 +3,9 @@ name: Daily GitHub Action
 
 on:
   schedule:
-    - cron: '47 10 * * *'
+    - cron: '53 10 * * *'
+
+  workflow_dispatch:
 
 jobs:
   daily-job:
@@ -11,4 +13,6 @@ jobs:
 
     steps:
       - name: Print daily message
-        run: echo "Hello! GitHub Action is running every day at 10 AM IST."
+        run: echo "Hello! GitHub Action is running successfully at 4:23 PM IST."
+
+
