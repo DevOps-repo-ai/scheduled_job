@@ -1,0 +1,16 @@
+
+name: Pull Request Workflow
+
+on:
+  pull_request:
+
+jobs:
+  test-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display PR message
+        run: echo "A Pull Request has been created!"
+
+      - name: Display branch information
+        run: echo "GitHub Actions is executing for a Pull Request."
