@@ -1,16 +1,20 @@
 
-name: Pull Request Workflow
+
+name: Pull Request Merge Workflow
 
 on:
   pull_request:
+    types: [closed]
 
 jobs:
   test-job:
+    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
 
     steps:
-      - name: Display PR message
-        run: echo "A Pull Request has been created!"
+      - name: Display merge message
+        run: echo "Pull Request successfully merged!"
 
       - name: Display branch information
-        run: echo "GitHub Actions is executing for a Pull Request."
+        run: echo "Feature branch has been merged into main."
+
